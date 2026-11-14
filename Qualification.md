@@ -25,7 +25,10 @@ https://www.shiken.or.jp/construction/second/qa/
 一般財団法人 日本データ通信協会
 https://www.dekyo.or.jp/shiken/chief/
 https://www.dekyo.or.jp/shiken/charge/
-
+|試験|実施|
+|:--|:--|
+|電気通信主任技術者|月|
+|工事担任者|月|
 
 ## 情報処理
 独立行政法人 情報処理推進機構
